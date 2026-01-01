@@ -1,0 +1,13 @@
+# Windows binaries
+*.exe
+*.dll
+*.obj
+*.o
+
+# Build folders
+build/
+bin/
+out/
+
+# VS Code local settings (optional)
+.vscode/*.log
